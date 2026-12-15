@@ -1,203 +1,176 @@
-\<!--   PROFILE README FOR: github.com/Awankem   Repository name must be exactly: Awankem -->
+# 👋 Hey, I'm Awankem Benjamin!
 
-\<div align="center">
+### 💻 Software Engineer | Full-Stack & Mobile Application Developer
 
-# 👋 Hello, I'm Awankem Benjamin
-
-### Software Engineer | Full-Stack & Mobile Application Developer
-
-\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=21&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Software;Flutter+%26+Mobile+App+Developer;Laravel+%26+Backend+Developer;Full-Stack+Software+Engineer;Always+Learning.+Always+Building](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=500\&size=21\&duration=3000\&pause=1000\&color=38BDF8\&center=true\&vCenter=true\&width=650\&lines=Building+Ideas+Into+Software;Flutter+%26+Mobile+App+Developer;Laravel+%26+Backend+Developer;Full-Stack+Software+Engineer;Always+Learning.+Always+Building)." alt="Typing introduction"/>
-
-\
-
+![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=650&lines=Building+Ideas+Into+Software;Flutter+%26+Mobile+App+Developer;Laravel+%26+Backend+Developer;Full-Stack+Software+Engineer;Always+Learning.+Always+Building.)
 
 📍 Cameroon 🇨🇲
 
-\</div>
+[![GitHub](https://img.shields.io/badge/GitHub-Awankem-181717?style=for-the-badge&logo=github)](https://github.com/Awankem)
+[![Profile Views](https://komarev.com/ghpvc/?username=Awankem&label=PROFILE+VIEWS&color=0e75b6&style=for-the-badge)](https://github.com/Awankem)
 
 ---
 
-## 💫 About Me
+## 🚀 About Me
 
-I'm **Awankem Benjamin**, a software developer with a Computer Engineering background and a passion for building practical, scalable technology solutions.
+I'm **Awankem Benjamin**, a Computer Engineering professional passionate about building practical, scalable and impactful software solutions.
 
-My primary focus is **full-stack software development and mobile application development**. I enjoy working across the entire development lifecycle, from designing user interfaces to developing backend services, managing databases, and deploying applications.
+My primary focus is **Full-Stack Development and Mobile Application Development**. I enjoy transforming ideas into functional applications, solving real-world problems and exploring technologies that make software more efficient and accessible.
 
-- 🔭 Building mobile applications and full-stack solutions.
+- 🔭 Currently building mobile and full-stack applications.
 - 📱 Focused on Flutter and cross-platform mobile development.
-- ⚙️ Developing backend systems using Laravel and PHP.
+- ⚙️ Developing backend applications using Laravel and PHP.
 - 🌐 Exploring modern frontend development with React and JavaScript.
 - 🗄️ Working with MySQL, Firebase and REST APIs.
 - 🧠 Interested in software architecture, networking and problem-solving.
-- 🚀 Long-term goal: Build innovative technology products and launch a software startup.
+- 🎯 Long-term goal: Build innovative technology products and launch my own software startup.
 
-> I believe in writing meaningful code, solving real-world problems and continuously improving as a software engineer.
-
----
-
-## 🧰 Technologies & Tools
-
-### Programming Languages
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=dart,php,js,kotlin,python,c](https://skillicons.dev/icons?i=dart,php,js,kotlin,python,c)" alt="Programming languages"/>
-\</p>
-
-### Frameworks & Libraries
-
-\<p> \<img src="[https://skillicons.dev/icons?i=flutter,laravel,react](https://skillicons.dev/icons?i=flutter,laravel,react)" alt="Frameworks"/> \</p>
-
-### Databases & Backend Technologies
-
-\<p> \<img src="[https://skillicons.dev/icons?i=mysql,firebase](https://skillicons.dev/icons?i=mysql,firebase)" alt="Databases and backend"/> \</p>
-
-### Development Tools
-
-\<p> \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux](https://skillicons.dev/icons?i=git,github,vscode,postman,docker,linux)" alt="Development tools"/> \</p>
+> 💡 I believe in writing meaningful code, solving real-world problems and continuously growing as a software engineer.
 
 ---
 
-## 🚀 Featured Projects
+## 🛠️ Tech Stack & Tools
 
-### 🏙️ 1. CleanCity — Civic Technology Platform
+### 💻 Programming Languages
 
-**A mobile-based civic technology platform for urban waste management in Cameroon.**
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=for-the-badge&logo=dart&logoColor=white)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
-CleanCity aims to improve communication between citizens and municipal authorities through technology.
+### ⚡ Frameworks & Libraries
 
-**Key Features**
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=for-the-badge&logo=flutter&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
 
-- Waste and sanitation issue reporting.
-- Photo capture and GPS location tagging.
-- Issue categorisation and community upvoting.
-- Administrative dashboard for managing reports.
-- Report assignment and status tracking.
-- Geographic hotspot analysis.
+### 🗄️ Databases & Backend
+
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-039BE5?style=for-the-badge&logo=firebase&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+
+### 🔧 Development Tools
+
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+
+---
+
+## 🌟 Featured Projects
+
+### 🏙️ CleanCity — Civic Technology Platform
+
+A mobile-based civic technology platform designed to improve urban waste management in Cameroon.
+
+**Key Features:**
+- 📸 Waste and sanitation issue reporting.
+- 📍 GPS-based location tagging.
+- 🗂️ Issue categorisation and community upvoting.
+- 🏢 Administrative dashboard for municipal workers.
+- 📊 Geographic hotspot analysis and reporting.
 
 **Tech Stack:** Flutter · Laravel · MySQL · REST API
 
----
+### 📱 Thunt — Teacher Hunt
 
-### 📱 2. Thunt — Teacher Hunt
+A mobile platform connecting students with qualified tutors.
 
-**A mobile platform connecting students with qualified tutors.**
-
-Thunt simplifies tutor discovery and communication by providing a platform where students can find and interact with tutors.
-
-**Key Features**
-
-- Tutor discovery and search.
-- Tutor profiles and verification.
-- Student and tutor authentication.
-- Real-time messaging.
-- Tutor profile and qualification management.
-- Booking-oriented user experience.
+**Key Features:**
+- 🔍 Tutor discovery and search.
+- 👨‍🏫 Tutor profiles and verification.
+- 🔐 Student and tutor authentication.
+- 💬 Real-time messaging.
+- 📚 Qualification and profile management.
 
 **Tech Stack:** Flutter · Dart · Firebase · Cloud Firestore
 
----
+### 🏢 SkyeTrack — Intern Attendance Management
 
-### 🏢 3. SkyeTrack — Intern Attendance Management
+A Laravel-based attendance management system that monitors intern presence within a company network.
 
-**A Laravel-based intern attendance management system.**
-
-SkyeTrack uses network-based device detection to help monitor intern attendance within a company environment.
-
-**Key Features**
-
-- Network device detection.
-- MAC address tracking.
-- Automated attendance records.
-- Daily sign-in and sign-out management.
-- Attendance dashboards.
-- Search and reporting functionality.
+**Key Features:**
+- 📡 Network-based device detection.
+- 💻 MAC address tracking.
+- 🕒 Automated attendance records.
+- 📅 Daily sign-in and sign-out management.
+- 📊 Attendance dashboards and reporting.
 
 **Tech Stack:** Laravel · PHP · MySQL · Livewire
 
 ---
 
-## 📌 Explore My Repositories
+## 📂 Explore My Repositories
 
-Here are some of my existing public repositories:
+Some of my public repositories:
 
-| Repository                                                                | Language |
-| ------------------------------------------------------------------------- | -------- |
-| [Flutter](https://github.com/Awankem/Flutter)                             | Dart     |
-| [Kotlin](https://github.com/Awankem/Kotlin)                               | Kotlin   |
-| [Python](https://github.com/Awankem/Python)                               | Python   |
-| [MY-C-CODES](https://github.com/Awankem/MY-C-CODES)                       | C        |
-| [C-Abstract-Data-Types](https://github.com/Awankem/C-Abstract-Data-Types) | C        |
+| Repository | Technology |
+|:---|:---|
+| [Flutter](https://github.com/Awankem/Flutter) | Dart / Flutter |
+| [Kotlin](https://github.com/Awankem/Kotlin) | Kotlin |
+| [Python](https://github.com/Awankem/Python) | Python |
+| [MY-C-CODES](https://github.com/Awankem/MY-C-CODES) | C |
+| [C-Abstract-Data-Types](https://github.com/Awankem/C-Abstract-Data-Types) | C |
 
-🔗 [Explore all my repositories →](https://github.com/Awankem?tab=repositories)
+🔗 **[Explore All My Repositories](https://github.com/Awankem?tab=repositories)**
 
 ---
 
 ## 📊 GitHub Statistics
 
-\<div align="center">
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Awankem&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github)
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Awankem&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Awankem\&show_icons=true\&theme=tokyonight\&hide_border=true\&include_all_commits=true\&rank_icon=github)" alt="GitHub Statistics"/>
+### 💻 Most Used Languages
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Awankem&layout=compact&theme=tokyonight&hide_border=true&langs_count=8](https://github-readme-stats.vercel.app/api/top-langs/?username=Awankem\&layout=compact\&theme=tokyonight\&hide_border=true\&langs_count=8)" alt="Most Used Languages"/>
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Awankem&layout=compact&theme=tokyonight&hide_border=true&langs_count=8)
 
-\<br/>
+### 🔥 Contribution Streak
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=Awankem&theme=tokyonight&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8](https://streak-stats.demolab.com?user=Awankem\&theme=tokyonight\&hide_border=true\&ring=38BDF8\&fire=38BDF8\&currStreakLabel=38BDF8)" alt="GitHub Contribution Streak"/>
-
-\</div>
+![GitHub Streak](https://streak-stats.demolab.com?user=Awankem&theme=tokyonight&hide_border=true&ring=38BDF8&fire=38BDF8&currStreakLabel=38BDF8)
 
 ---
 
 ## 📈 Contribution Activity
 
-\<div align="center">
-
-\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=Awankem&bg_color=1a1b27&color=70a5fd&line=38bdf8&point=ffffff&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=Awankem\&bg_color=1a1b27\&color=70a5fd\&line=38bdf8\&point=ffffff\&area=true\&hide_border=true)" width="100%" alt="Contribution Activity Graph"/>
-
-\</div>
+![Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Awankem&bg_color=1a1b27&color=70a5fd&line=38bdf8&point=ffffff&area=true&hide_border=true)
 
 ---
 
 ## 🏆 GitHub Achievements
 
-\<div align="center">
-
-\<img src="[https://github-profile-trophy.vercel.app/?username=Awankem&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&column=6](https://github-profile-trophy.vercel.app/?username=Awankem\&theme=tokyonight\&no-frame=true\&no-bg=true\&margin-w=5\&column=6)" width="100%" alt="GitHub Trophies"/>
-
-\</div>
+![GitHub Trophies](https://github-profile-trophy.vercel.app/?username=Awankem&theme=tokyonight&no-frame=true&no-bg=true&margin-w=5&column=6)
 
 ---
 
 ## 🎯 Current Interests
 
-- Full-stack application architecture.
-- Cross-platform mobile development.
-- REST API development and integration.
-- Database design and optimisation.
-- Cloud deployment and DevOps.
-- Networking and software security.
-- Building products that solve real-world problems.
+- 📱 Cross-platform mobile application development.
+- 🌐 Full-stack application architecture.
+- ⚙️ Backend engineering and REST API development.
+- 🗄️ Database design and optimisation.
+- ☁️ Cloud deployment and DevOps.
+- 🔐 Networking and software security.
+- 🚀 Building technology products that solve real-world problems.
 
 ---
 
 ## 🤝 Let's Connect
 
-I'm open to collaborating on software projects, learning from other developers and exploring opportunities to build impactful products.
+I'm always open to:
+- Collaborating on interesting software projects.
+- Connecting with developers and technology enthusiasts.
+- Exploring innovative ideas.
+- Learning and sharing knowledge.
 
-\<div align="center">
-
-
-
-**Have an interesting project? Let's build something great together!**
-
-### 💙 Building Today. Innovating Tomorrow. 🚀
-
-\</div>
+🐙 **GitHub:** [@Awankem](https://github.com/Awankem)
 
 ---
 
-\<div align="center">
+### 💙 Building Today. Innovating Tomorrow. 🚀
 
-\<sub>Designed with 💙 by Awankem Benjamin\</sub>
-
-\</div>
+*Designed and developed with passion by Awankem Benjamin.*
